@@ -1,0 +1,13 @@
+x_metric,y_metric,method,coefficient,p_value,n
+profit_margin,total_laid_off,pearson,0.32412794152676716,0.2043613148008196,17
+profit_margin,total_laid_off,spearman,0.31430331275092266,0.21921007105079018,17
+profit_margin,percentage_laid_off,pearson,-0.6005287478894079,0.010801488449974224,17
+profit_margin,percentage_laid_off,spearman,-0.5379988292610854,0.02590250729408246,17
+revenue_growth_yoy,total_laid_off,pearson,-0.257484434605302,0.4191222642861561,12
+revenue_growth_yoy,total_laid_off,spearman,-0.28119551335048154,0.3759526122049031,12
+operating_margin,total_laid_off,pearson,0.4958066894299233,0.04296921630587761,17
+operating_margin,total_laid_off,spearman,0.47636595838811713,0.05322142343422689,17
+debt_to_assets,total_laid_off,pearson,0.098062448971646,0.7080849976296439,17
+debt_to_assets,total_laid_off,spearman,0.008594231208033041,0.9738849826749756,17
+cash_to_assets,total_laid_off,pearson,-0.5753307398314995,0.015676011403114233,17
+cash_to_assets,total_laid_off,spearman,-0.6322898674481452,0.006460728420611777,17

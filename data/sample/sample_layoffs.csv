@@ -1,0 +1,20 @@
+company,location,industry,total_laid_off,percentage_laid_off,date,stage,country,funds_raised
+Meta,Menlo Park,Consumer,11000,0.13,2022-11-09,Post-IPO,United States,26000
+Meta,Menlo Park,Consumer,10000,0.11,2023-03-14,Post-IPO,United States,26000
+Google,Mountain View,Consumer,12000,0.06,2023-01-20,Post-IPO,United States,36000
+Amazon,Seattle,Retail,18000,0.05,2023-01-04,Post-IPO,United States,108000
+Amazon,Seattle,Retail,9000,0.02,2023-03-20,Post-IPO,United States,108000
+Microsoft,Redmond,Software,10000,0.05,2023-01-18,Post-IPO,United States,1000
+Salesforce,San Francisco,Software,8000,0.10,2023-01-04,Post-IPO,United States,65000
+Intel,Santa Clara,Hardware,5000,0.05,2023-05-01,Post-IPO,United States,12900
+Cisco,San Jose,Infrastructure,4100,0.05,2022-11-16,Post-IPO,United States,2
+PayPal,San Jose,Finance,2000,0.07,2023-01-31,Post-IPO,United States,216
+Uber,San Francisco,Transportation,3700,0.14,2020-05-06,Post-IPO,United States,24700
+Lyft,San Francisco,Transportation,1072,0.26,2023-04-27,Post-IPO,United States,4900
+Zoom,San Jose,Software,1300,0.15,2023-02-07,Post-IPO,United States,276
+Shopify,Ottawa,Retail,1000,0.10,2022-07-26,Post-IPO,Canada,12200
+Shopify,Ottawa,Retail,2000,0.20,2023-05-04,Post-IPO,Canada,12200
+Snap,Los Angeles,Consumer,1280,0.20,2022-08-31,Post-IPO,United States,4900
+Twilio,San Francisco,Infrastructure,1500,0.17,2023-02-13,Post-IPO,United States,2200
+DocuSign,San Francisco,Software,680,0.09,2023-02-16,Post-IPO,United States,536
+

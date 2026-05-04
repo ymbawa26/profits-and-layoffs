@@ -1,0 +1,3 @@
+model,observations,r_squared,aic,bic
+Model A: OLS predicting log layoff size,12,0.915293738965907,17.492606483232844,20.886953031748845
+Model B: logistic regression predicting company-year layoffs,28,,43.08370350155012,55.073544093126955

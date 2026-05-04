@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "buildCommand": "echo 'Static dashboard already generated in public/'",
+  "outputDirectory": "public",
+  "installCommand": "echo 'No install needed for static Vercel deploy'",
+  "framework": null
+}

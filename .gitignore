@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+charts/.matplotlib/
+data/raw/sec/*
+!data/raw/sec/.gitkeep
+*.duckdb
+*.duckdb.wal
+.vercel

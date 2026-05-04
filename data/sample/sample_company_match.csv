@@ -1,0 +1,16 @@
+layoff_company,sec_name,ticker,cik,sector,public_company_flag
+Meta,"Meta Platforms, Inc.",META,1326801,Internet Platforms,true
+Google,"Alphabet Inc.",GOOGL,1652044,Internet Platforms,true
+Amazon,"Amazon.com, Inc.",AMZN,1018724,E-commerce and Cloud,true
+Microsoft,Microsoft Corporation,MSFT,789019,Software,true
+Salesforce,"Salesforce, Inc.",CRM,1108524,Software,true
+Intel,Intel Corporation,INTC,50863,Semiconductors,true
+Cisco,"Cisco Systems, Inc.",CSCO,858877,Networking,true
+PayPal,"PayPal Holdings, Inc.",PYPL,1633917,Fintech,true
+Uber,"Uber Technologies, Inc.",UBER,1543151,Mobility,true
+Lyft,"Lyft, Inc.",LYFT,1759509,Mobility,true
+Zoom,"Zoom Video Communications, Inc.",ZM,1585521,Software,true
+Shopify,Shopify Inc.,SHOP,1594805,E-commerce Software,true
+Snap,"Snap Inc.",SNAP,1564408,Social Media,true
+Twilio,Twilio Inc.,TWLO,1447669,Cloud Communications,true
+

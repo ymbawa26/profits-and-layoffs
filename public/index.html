@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profits and Layoffs</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Analytics engineering portfolio project</p>
+    <h1>Profits and Layoffs</h1>
+    <p class="subtitle">Are public tech companies cutting workers because they have to, or are profitable firms also reducing headcount?</p>
+    <div class="actions">
+      <a href="https://github.com/ymbawa26/profits-and-layoffs" target="_blank" rel="noreferrer">View GitHub</a>
+      <a href="#findings">Read findings</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="kpis" aria-label="Executive summary">
+      <div><span>14</span><p>Matched public companies</p></div>
+      <div><span>17</span><p>Layoff events analyzed</p></div>
+      <div><span>100,952</span><p>Workers laid off in sample</p></div>
+      <div><span>58.8%</span><p>Events from profitable firms</p></div>
+    </section>
+
+    <section id="findings" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Key findings</p>
+        <h2>Financial weakness was not the only pattern in the sample.</h2>
+      </div>
+      <ol class="insights"><li>The largest weak-financial-context layoffs in the sample included Amazon, Meta, Amazon.</li></ol>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Evidence</p>
+        <h2>Charts generated from the DuckDB pipeline</h2>
+      </div>
+      <div class="chart-grid">
+        <figure class="chart-card">
+          <img src="charts/layoffs_over_time.png" alt="Layoff Events Over Time">
+          <figcaption>Layoff Events Over Time</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+          <img src="charts/top_companies_by_layoffs.png" alt="Top Companies by Layoffs">
+          <figcaption>Top Companies by Layoffs</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+          <img src="charts/profit_margin_vs_layoffs.png" alt="Profit Margin vs Layoff Size">
+          <figcaption>Profit Margin vs Layoff Size</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+          <img src="charts/revenue_growth_vs_layoffs.png" alt="Revenue Growth vs Layoff Size">
+          <figcaption>Revenue Growth vs Layoff Size</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+          <img src="charts/cash_vs_layoffs.png" alt="Cash-to-Assets vs Layoff Size">
+          <figcaption>Cash-to-Assets vs Layoff Size</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+          <img src="charts/debt_vs_layoffs.png" alt="Debt-to-Assets vs Layoff Size">
+          <figcaption>Debt-to-Assets vs Layoff Size</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+          <img src="charts/strategic_cutters_quadrant.png" alt="Strategic Cutters Quadrant">
+          <figcaption>Strategic Cutters Quadrant</figcaption>
+        </figure>
+        
+
+        <figure class="chart-card">
+          <img src="charts/company_classification.png" alt="Layoff Context Classification">
+          <figcaption>Layoff Context Classification</figcaption>
+        </figure>
+        </div>
+    </section>
+
+    <section class="section split">
+      <div>
+        <p class="eyebrow">Top layoffs</p>
+        <h2>Largest matched companies by reported layoffs</h2>
+        <table><thead><tr><th>Company</th><th>Total Laid Off</th></tr></thead><tbody><tr><td>Amazon</td><td>27,000</td></tr><tr><td>Meta</td><td>21,000</td></tr><tr><td>Google</td><td>12,000</td></tr><tr><td>Microsoft</td><td>10,000</td></tr><tr><td>Salesforce</td><td>8,000</td></tr><tr><td>Intel</td><td>5,000</td></tr><tr><td>Cisco</td><td>4,100</td></tr><tr><td>Uber</td><td>3,700</td></tr></tbody></table>
+      </div>
+      <div>
+        <p class="eyebrow">Classification</p>
+        <h2>Layoff context categories</h2>
+        <table><thead><tr><th>Layoff Context Category</th><th>Event Count</th><th>Workers Laid Off</th></tr></thead><tbody><tr><td>distressed layoffs</td><td>9</td><td>46,552</td></tr><tr><td>strategic cost-cutting layoffs</td><td>4</td><td>25,300</td></tr><tr><td>unclear/mixed cases</td><td>3</td><td>24,100</td></tr><tr><td>growth slowdown layoffs</td><td>1</td><td>5,000</td></tr></tbody></table>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Statistical results</p>
+        <h2>Correlation and regression outputs</h2>
+      </div>
+      <div class="split">
+        <div>
+          <h3>Strongest correlations</h3>
+          <table><thead><tr><th>X Metric</th><th>Y Metric</th><th>Method</th><th>Coefficient</th><th>P Value</th><th>N</th></tr></thead><tbody><tr><td>cash_to_assets</td><td>total_laid_off</td><td>spearman</td><td>-0.632</td><td>0.0065</td><td>17</td></tr><tr><td>profit_margin</td><td>percentage_laid_off</td><td>pearson</td><td>-0.601</td><td>0.0108</td><td>17</td></tr><tr><td>cash_to_assets</td><td>total_laid_off</td><td>pearson</td><td>-0.575</td><td>0.0157</td><td>17</td></tr><tr><td>profit_margin</td><td>percentage_laid_off</td><td>spearman</td><td>-0.538</td><td>0.0259</td><td>17</td></tr><tr><td>operating_margin</td><td>total_laid_off</td><td>pearson</td><td>0.496</td><td>0.043</td><td>17</td></tr><tr><td>operating_margin</td><td>total_laid_off</td><td>spearman</td><td>0.476</td><td>0.0532</td><td>17</td></tr><tr><td>profit_margin</td><td>total_laid_off</td><td>pearson</td><td>0.324</td><td>0.2044</td><td>17</td></tr><tr><td>profit_margin</td><td>total_laid_off</td><td>spearman</td><td>0.314</td><td>0.2192</td><td>17</td></tr></tbody></table>
+        </div>
+        <div>
+          <h3>OLS layoff-size model</h3>
+          <table><thead><tr><th>Term</th><th>Coefficient</th><th>P Value</th><th>N</th></tr></thead><tbody><tr><td>profit_margin</td><td>-0.023</td><td>0.9921</td><td>12</td></tr><tr><td>revenue_growth_yoy</td><td>0.943</td><td>0.6765</td><td>12</td></tr><tr><td>operating_margin</td><td>0.313</td><td>0.921</td><td>12</td></tr><tr><td>debt_to_assets</td><td>-1.219</td><td>0.5332</td><td>12</td></tr><tr><td>cash_to_assets</td><td>-1.184</td><td>0.6089</td><td>12</td></tr><tr><td>log_revenue</td><td>0.462</td><td>0.0448</td><td>12</td></tr></tbody></table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Methodology</p>
+        <h2>Built for reproducible public-data analysis</h2>
+      </div>
+      <p class="body-copy">The project combines a Layoffs.fyi-style events file, manual public-company matching, and SEC Financial Statement Data Sets. SQL transformations normalize XBRL facts into company-year metrics, join layoffs to prior financials, and produce tested analysis tables. Findings are descriptive and associational, not causal claims.</p>
+    </section>
+  </main>
+</body>
+</html>

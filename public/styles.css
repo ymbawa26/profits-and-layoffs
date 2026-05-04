@@ -1,0 +1,243 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f8fb;
+  --panel: #ffffff;
+  --ink: #111827;
+  --muted: #5b6472;
+  --line: #d9dee8;
+  --accent: #2563eb;
+  --accent-dark: #1e40af;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+.hero {
+  min-height: 72vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 72px max(24px, 8vw) 48px;
+  background:
+    linear-gradient(90deg, rgba(17, 24, 39, 0.92), rgba(17, 24, 39, 0.68)),
+    url("charts/strategic_cutters_quadrant.png");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero .eyebrow {
+  color: #93c5fd;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 980px;
+  margin-bottom: 16px;
+  font-size: clamp(3rem, 8vw, 7rem);
+  line-height: 0.95;
+}
+
+h2 {
+  max-width: 920px;
+  margin-bottom: 18px;
+  font-size: clamp(1.7rem, 4vw, 3rem);
+  line-height: 1.05;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+.subtitle {
+  max-width: 840px;
+  color: #e5e7eb;
+  font-size: clamp(1.1rem, 2vw, 1.45rem);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 6px;
+  color: #fff;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.actions a:first-child {
+  border-color: var(--accent);
+  background: var(--accent);
+}
+
+main {
+  padding-bottom: 64px;
+}
+
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  max-width: 1180px;
+  margin: -52px auto 56px;
+  border: 1px solid var(--line);
+  background: var(--line);
+}
+
+.kpis div {
+  min-height: 132px;
+  padding: 24px;
+  background: var(--panel);
+}
+
+.kpis span {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent-dark);
+  font-size: clamp(1.7rem, 4vw, 2.7rem);
+  font-weight: 850;
+}
+
+.kpis p,
+.body-copy,
+figcaption,
+td,
+th,
+li {
+  color: var(--muted);
+}
+
+.section {
+  max-width: 1180px;
+  margin: 0 auto 64px;
+  padding: 0 24px;
+}
+
+.section-heading {
+  margin-bottom: 24px;
+}
+
+.insights {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding-left: 22px;
+}
+
+.insights li {
+  padding: 16px 18px 16px 8px;
+  border-top: 1px solid var(--line);
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.chart-card {
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+}
+
+.chart-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.chart-card figcaption {
+  margin-top: 10px;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  font-size: 0.92rem;
+}
+
+th,
+td {
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  color: var(--ink);
+  background: #eef2ff;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+}
+
+tr:last-child td {
+  border-bottom: 0;
+}
+
+.body-copy {
+  max-width: 860px;
+  font-size: 1.08rem;
+}
+
+@media (max-width: 820px) {
+  .kpis,
+  .insights,
+  .chart-grid,
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 64vh;
+  }
+}
+
